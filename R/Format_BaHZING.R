@@ -46,7 +46,7 @@
 #' @name Format_BaHZING
 
 # Declare global variables
-globalVariables(c("Domain"))
+globalVariables(c("Domain", "id"))
 
 Format_BaHZING <- function(phyloseq.object) {
   # Initialize variables to store taxonomic levels and ASV information
